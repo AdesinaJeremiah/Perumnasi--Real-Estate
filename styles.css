@@ -574,18 +574,18 @@ p {
 
   .features-section-three-left-img {
     height: 300px;
-    width: 80%;
+    width: 100%;
     padding-bottom: 20px;
   }
 
   .features-section-three-right-img-one {
     height: 300px;
-    width: 80%;
+    width: 100%;
   }
 
   .features-section-three-right-img-two {
     height: 300px;
-    width: 80%;
+    width: 100%;
   }
 
   /* Frequently Asked Questions */
@@ -645,5 +645,87 @@ p {
     width: 100%;
     flex-direction: column;
     row-gap: 8px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .nav-and-hero h1 {
+    font-size: 3.5rem;
+    line-height: 55px;
+  }
+
+  .features-left h2 {
+    font-size: 2.25rem;
+    width: 100%;
+  }
+
+  .features-right h2 {
+    font-size: 1.75rem;
+  }
+
+  .features-right p {
+    font-size: 1rem;
+  }
+
+  .features-section-three {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .features-section-three-left-img {
+    height: 300px;
+    width: 100%;
+    padding-bottom: 20px;
+  }
+
+  .features-section-three-right-img-one {
+    height: 300px;
+    width: 100%;
+  }
+
+  .features-section-three-right-img-two {
+    height: 300px;
+    width: 100%;
+  }
+
+  .features-section-three-left {
+    width: 100%;
+  }
+
+  .features-section-three-right {
+    width: 100%;
+  }
+
+  br {
+    display: none;
+  }
+
+  .frequently-asked-questions {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .frequently-asked-questions-left {
+    width: 100%;
+  }
+
+  .frequently-left {
+    width: 100%;
+  }
+
+  .frequently-left h2 {
+    width: 100%;
+    font-size: 2.25rem;
+    padding-bottom: 5px;
+  }
+
+  .frequently-left p {
+    width: 100%;
+    padding-bottom: 40px;
+  }
+
+  .frequently-right {
+    width: 100%;
+    row-gap: 40px;
   }
 }
